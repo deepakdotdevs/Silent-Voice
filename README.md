@@ -1,3 +1,14 @@
+# 👥 Team Members
+
+| Name          | Roll Number     |
+|---------------|------------------|
+| Deepak        | 2401010085       |
+| Muskan        | 2401010155       |
+| Deepak        | 2401010190       |
+| Ritik Sharma  | 2401010058       |
+
+---
+
 # 🔊 SilentVoice - Campus Safety Platform
 
 **SilentVoice** is a modern, full-stack anonymous reporting platform designed for campus safety. It empowers students to report incidents anonymously while providing administrators with powerful tools to track and resolve safety issues in real-time.
@@ -37,6 +48,7 @@
 - Dark theme optimized for accessibility
 
 ---
+
 
 ## 🏗️ Architecture
 
